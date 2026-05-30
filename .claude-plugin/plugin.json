@@ -1,0 +1,7 @@
+{
+  "name": "memory-keeper",
+  "description": "Cross-session project memory. Maintains PLAN.md (stable goal + milestones) and PROGRESS.md (live state) at the project root so large projects resume cleanly across separate Claude Code sessions.",
+  "version": "0.1.0",
+  "author": { "name": "Mercedes Wolfe" },
+  "keywords": ["memory", "resume", "handoff", "plan", "progress", "session", "context"]
+}
